@@ -1,5 +1,6 @@
 # 💫 About Me:
-🚀 Working at <b><a href="https://vectorshift.ai/">Vectorshift</a></b> to bring AI automation to the masses<br>
+🚀 Doing my M.Eng in CS at Cornell<br>
+⌛ Previously worked at Vectorshift (YC s23) and Founding engineer at Niti.AI<br> 
 🔭 Built <a href="https://github.com/ishaan812/Github-OpenAPI-Search">Github OpenAPI Search</a> for <b>Google Summer of Code 2023</b><br>
 👯 I’m looking to collaborate on cool open source projects<br>
 🌐 I'm also learning to work with <b>Web3</b><br>
